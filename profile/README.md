@@ -1,95 +1,31 @@
 <p align="center">
-  <img src="https://i.imgur.com/fMk8fID.jpeg" alt="Fury Banner" width="100%" />
+  <a href="https://fury.bot"><img src="https://fury.bot/og/site-home.jpg" alt="Fury Bot: memecoin launch and trading terminal" width="100%" /></a>
 </p>
+
+<h1 align="center">Fury Bot</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=furydotbot&label=Profile%20views&color=952bff&style=flat-square" alt="furydotbot" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Open%20Source-Yes-00b386?style=flat-square&logo=github" alt="Open Source" />
+  <b>The memecoin launch and trading terminal for Solana, Robinhood Chain and seven more EVM chains.</b><br>
+  <a href="https://fury.bot">fury.bot</a>
 </p>
 
-<h1 align="center">Unleash the Power of Fury 🟣</h1>
-<h3 align="center">
-  Fury provides a set of open-source SDKs designed to simplify web3 development.<br>
-  Whether you're building a trading bot, a trading platform, or a DEX tool, our unified API helps you interact with the blockchain.
-</h3>
+Fury Bot (fury.bot) is a memecoin launch and trading terminal for Solana, Robinhood Chain and seven more EVM chains: X/Twitter tracker, bundled launches, snipers, copy trade and automated exits, for a flat 1% fee.
 
-<p align="center">
-  <a href="https://fury.bot/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20%20www.Fury.bot-%F0%9F%8C%90-952bff?style=for-the-badge" alt="Visit Fury Website" />
-  </a>
-</p>
+- Live X/Twitter tracker with deploy suggestions: turn a post into a coin.
+- Launch on Pump.fun, LetsBonk, Bags, pons, Four.meme and more, with your wallets buying in block 0.
+- Run every wallet of the launch from one screen; trade with snipers, copy trade and exits (take profit, stop loss, trailing) that keep running with the tab closed.
+- One flat 1% fee, no subscription.
 
-<p align="center">
-  <a href="https://x.com/furydotbot" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Fury on X" />
-  </a>
-  <a href="https://t.me/furysolana" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Fury on Telegram" />
-  </a>
-  <a href="https://discord.gg/aqARWPEP3h" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Fury on Discord" />
-  </a>
-</p>
+| | |
+|---|---|
+| Website | https://fury.bot |
+| App | https://app.fury.bot |
+| Docs | https://docs.fury.bot/docs |
+| Chains and launchpads | https://fury.bot/chains |
+| X | https://x.com/furydotbot |
+| Telegram | https://t.me/furybotnews |
+| Discord | https://discord.com/invite/aqARWPEP3h |
 
-<hr>
+Fury Bot is not Forex Fury (a forex robot for MetaTrader) and not a Discord bot.
 
-<h2 align="center">📘 How to Use</h2>
-<p align="center">
-  To learn how to use Fury UI and its SDKs, please visit the following link:<br><br>
-  👉 <a href="https://docs.fury.bot/">https://docs.fury.bot/</a>
-</p>
-
-<h2 align="center">🛠️ Need Help?</h2>
-<p align="center">
-  To get help, report issues, or find answers to common questions about Fury, check out our support center:<br><br>
-  👉 <a href="https://help.fury.bot/">https://help.fury.bot/</a>
-</p>
-
-<hr>
-
-<h2 align="center">🤝 Built with Fury SDK</h2>
-
-<table align="center">
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/furydotbot/solana-ui"><code>raze.bot</code></a></td>
-      <td>Frontend interface by <strong>Raze.bot</strong> using Fury SDKs to interact with Solana tools and bots.</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr>
-
-<h2 align="center">🧰 Fury SDKs</h2>
-
-<table align="center">
-  <thead>
-    <tr>
-      <th align="left">SDK</th>
-      <th align="left">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/furydotbot/typescript-sdk"><code>typescript-sdk</code></a></td>
-      <td>TypeScript SDK to integrate with Fury bot infrastructure easily.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/furydotbot/rust-sdk"><code>rust-sdk</code></a></td>
-      <td>Native Rust SDK to interact with Fury seamlessly in Solana environments.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/furydotbot/python-sdk"><code>python-sdk</code></a></td>
-      <td>Python SDK for rapid integration with Fury bot services.</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr>
+The repositories below are earlier Fury SDKs and tools, kept for reference. For the product, go to [fury.bot](https://fury.bot).
